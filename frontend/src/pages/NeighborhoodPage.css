@@ -1,0 +1,75 @@
+.neighborhood-page {
+  display: flex;
+  flex-direction: column;
+}
+
+.neighbors-list,
+.posts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.neighbor-card {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.neighbor-card:hover {
+  transform: translateX(4px);
+  box-shadow: 0 5px 15px rgba(245, 87, 108, 0.3);
+}
+
+.neighbor-info h4 {
+  margin-bottom: 4px;
+}
+
+.location {
+  font-size: 0.85em;
+  opacity: 0.9;
+  margin: 2px 0;
+}
+
+.status {
+  font-size: 0.85em;
+  opacity: 0.85;
+}
+
+.section {
+  margin-bottom: 20px;
+}
+
+.section h3 {
+  margin-bottom: 12px;
+  color: #333;
+  font-size: 1.1em;
+}
+
+.post {
+  background: #f9f9f9;
+  padding: 12px;
+  border-radius: 8px;
+  border-left: 4px solid #f5576c;
+}
+
+.post strong {
+  display: block;
+  margin-bottom: 4px;
+  color: #333;
+}
+
+.post p {
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.post-footer {
+  display: flex;
+  gap: 10px;
+  font-size: 0.9em;
+  color: #999;
+}

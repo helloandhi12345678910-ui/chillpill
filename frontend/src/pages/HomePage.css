@@ -1,0 +1,10 @@
+.home-page {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.home-page .container {
+  flex: 1;
+  padding-bottom: 30px;
+}
